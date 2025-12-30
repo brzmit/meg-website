@@ -24,7 +24,7 @@
 
     /* Typography */
     --font-main: 'Inter', system-ui, -apple-system, sans-serif;
-    --font-heading: 'Space Grotesk', sans-serif;
+    --font-heading: 'Libre Caslon Text', serif;
 
     /* Spacing */
     --container-width: 1200px;
@@ -107,13 +107,15 @@ h2 {
 }
 
 h3 {
-    font-size: 1.5rem;
-    margin-bottom: 0.5rem;
+    font-size: 1.6rem;
+    margin-bottom: 0.75rem;
 }
 
 p {
     margin-bottom: 1.5rem;
     color: var(--text-muted);
+    font-size: 1.1rem;
+    line-height: 1.7;
 }
 
 /* Utilities */
@@ -281,9 +283,9 @@ header .container {
     grid-template-columns: 1fr;
     /* Single column */
     gap: 4rem;
-    align-items: center;
-    text-align: center;
-    /* Center text */
+    align-items: stretch;
+    text-align: left;
+    /* Left align text for better readability with new icons */
 }
 
 .hero-content {
@@ -295,6 +297,8 @@ header .container {
     /* Center block */
     margin-top: calc(10vh - 35px);
     /* Raised higher for CTA visibility */
+    text-align: center;
+    /* Keep hero center aligned */
 }
 
 /* ... (Visual section skipped as it remains similar) ... */
@@ -427,9 +431,61 @@ header .container {
 }
 
 .form-control:focus {
-    outline: none;
-    border-color: var(--primary);
     background: rgba(255, 255, 255, 0.05);
+}
+
+/* About Prose Styling */
+.about-prose {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about-lead {
+    font-size: 1.25rem;
+    color: var(--text-main);
+    margin-bottom: 2rem;
+    font-weight: 500;
+}
+
+.about-prose h3 {
+    margin-top: 3rem;
+    margin-bottom: 1.5rem;
+    color: var(--primary);
+    font-size: 1.4rem;
+}
+
+.core-beliefs {
+    list-style: none;
+    margin-bottom: 2.5rem;
+}
+
+.core-beliefs li {
+    position: relative;
+    padding-left: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.15rem;
+    color: var(--text-main);
+}
+
+.core-beliefs li::before {
+    content: '\f00c';
+    /* FontAwesome check */
+    font-family: 'Font Awesome 6 Free';
+    font-weight: 900;
+    position: absolute;
+    left: 0;
+    top: 0.2rem;
+    color: var(--primary);
+}
+
+.about-closing {
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: #fff;
+    margin-top: 2rem;
+    border-left: 4px solid var(--primary);
+    padding-left: 1.5rem;
 }
 
 /* Certifications Grid */
