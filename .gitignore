@@ -1,15 +1,22 @@
-# System Files
+# OS files
 .DS_Store
 Thumbs.db
 
-# Sensitive/Large Files
-business_plan.zip
-capability_statement.zip
-*.pdf
-Private & Shared/
-
-# Planning/Internal Docs
-FUTURE_IDEAS.md
-
 # Logs
 *.log
+
+# Private and confidential business documents
+/Private & Shared/
+/capability_extracted/
+business_plan.zip
+capability_statement.zip
+MBE_Houston__Certification__25-06-16749.pdf
+
+# Design inspiration, research drafts, and internal planning notes
+/website_upgrade_inspiration/
+/backup_v1/
+/sam-gov-vector-logo/
+FUTURE_IDEAS.md
+codex_upgrade_ideas.md
+walkthrough.md
+DEPLOYMENT_CHECKLIST.md
