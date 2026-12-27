@@ -351,16 +351,6 @@ ol {
   color: var(--azure-bright);
 }
 
-.brand-tag {
-  font-family: var(--font-mono);
-  font-size: 0.65rem;
-  letter-spacing: 0.08em;
-  color: var(--ink-muted);
-  padding: 0.15rem 0.45rem;
-  border-radius: 4px;
-  border: 1px solid var(--border-subtle);
-}
-
 .primary-nav {
   display: flex;
   align-items: center;
@@ -2063,8 +2053,7 @@ textarea.form-control {
   }
 
   .primary-nav,
-  .header-actions .calendly-trigger,
-  .brand-tag {
+  .header-actions .calendly-trigger {
     display: none;
   }
 
